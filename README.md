@@ -4,7 +4,7 @@
 
 ### 2D & 3D Game Developer (Godot) · Mobile App Developer (.NET MAUI) · C# Desktop & Python Developer
 
-*Building 2D & 3D games, cross-platform Android/iOS mobile apps (.NET MAUI), Windows desktop software, Python tools, and responsive websites.*
+*Building 2D & 3D games, cross-platform Android mobile apps (.NET MAUI), Windows desktop software, Python tools, and responsive websites.*
 
 [![MelodyBox App](https://img.shields.io/badge/Download_App-MelodyBox_(APK_%2F_EXE)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/rnetehan/melodybox-app)
 [![Playable Game](https://img.shields.io/badge/Play_My_Game-St._Jude_Laboratory-e63946?style=for-the-badge&logo=godotengine&logoColor=white)](https://github.com/rnetehan/lab-horror-showcase)
@@ -48,7 +48,7 @@
 
 ## What I Can Build For You
 
-- **Mobile App Development (.NET MAUI — Android & iOS):** Cross-platform mobile applications with custom UI/XAML, media playback, offline storage, REST/streaming integrations, and localization.
+- **Mobile App Development (.NET MAUI — Android):** Cross-platform mobile applications with custom UI/XAML, media playback, offline storage, REST/streaming integrations, and localization.
 - **2D & 3D Game Development (Godot):** Complete gameplay systems, character controllers, AI, UI/HUD, inventory, save/load, and localization for any 2D or 3D genre.
 - **Windows Desktop Software (C# / .NET WinForms):** Custom business applications, CRUD management tools, admin panels, and database-backed software.
 - **Python & Databases (MySQL / SQLite):** Automation scripts, backend utilities, relational database design, and data management.
